@@ -1,0 +1,64 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+release/
+*.tsbuildinfo
+
+# local captures
+shots/
+
+# logs & temp
+*.log
+*.tmp
+.tmp/
+_tmp/
+.npm-cache/
+.npm-cache-cloudflare/
+.wrangler/
+__pycache__/
+*.pyc
+.venv/
+.tools/
+
+# desktop / mobile runtime data
+edge-profile*/
+android-user/
+android-build/
+mobile-site/
+pages-site/
+
+# secrets & deployment (never commit)
+.deed-token
+.deed-site.json
+.deed-mobile.json
+.cf-workers-subdomain
+sync-worker/wrangler.local.toml
+.env
+.env.*
+!.env.example
+
+# binaries / archives
+*.apk
+*.exe
+*.dmg
+*.zip
+*.tar.gz
+*.jks
+*.keystore
+
+# internal docs: product manual, audit, generated docs
+docs/internal/
+
+# local build/deploy helpers (machine-specific)
+启动问渠.cmd
+android-pack-apk.mjs
+make-android-icons.cjs
+deploy-deed-update.mjs
+deploy-mobile-update.mjs
+
+# OS
+.DS_Store
+Thumbs.db
